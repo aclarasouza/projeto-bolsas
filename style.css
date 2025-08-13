@@ -63,7 +63,7 @@ header{
   position: absolute;
   z-index: 2;
   gap: 3rem;
-  margin-top:12rem;
+  margin-top:8rem;
   margin-left:10rem;
   width: 25rem;
   flex-direction: column;
@@ -87,7 +87,7 @@ header{
   color: white;
   border: 0;
  }
- .primeira-fileira{
+ .primeira-fileira, .segunda-fileira{
   display: flex;
   justify-content: center;
   text-align: center;
@@ -101,5 +101,5 @@ header{
 
  .bolsa{
   width: 290px;
-  height: 270px;
+  height: 100%;
  }
