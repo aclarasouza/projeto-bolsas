@@ -87,7 +87,7 @@ header{
   color: white;
   border: 0;
  }
- .primeira-fileira, .segunda-fileira{
+ .primeira-fileira, .segunda-fileira, .terceira-fileira{
   display: flex;
   justify-content: center;
   text-align: center;
