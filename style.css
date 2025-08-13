@@ -29,3 +29,25 @@ body {
 a {
   text-decoration: none;
 }
+
+
+img{
+  height: 35px;
+}
+.logo{
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  color: black;
+   .verde{
+    color: #038f26;
+  }
+
+}
+header{
+  display: flex;
+  justify-content: space-evenly;
+  height: 55px;
+  align-items: center;
+}
