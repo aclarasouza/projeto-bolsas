@@ -50,6 +50,9 @@ header{
   justify-content: space-evenly;
   height: 55px;
   align-items: center;
+  a{
+    color: black;
+  }
  
 }
 .container{
@@ -129,4 +132,14 @@ header{
   gap: 25px;
   display: flex;
   margin-top: 20px;
+  font-weight: 500;
+}
+
+footer{
+  display: flex;
+  justify-content: center;
+  background-color: #d7d7d7;
+  padding: 20px;
+  font-size: 15px;
+
 }
