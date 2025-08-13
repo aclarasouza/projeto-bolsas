@@ -103,3 +103,30 @@ header{
   width: 290px;
   height: 100%;
  }
+
+.rodape{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 100px;
+  border-top: hsl(0, 7%, 85%) 2px solid;
+  height: 150px;
+  img{
+   height: 25px;
+  
+  }
+}
+
+.apps{
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.textos{
+  gap: 25px;
+  display: flex;
+  margin-top: 20px;
+}
