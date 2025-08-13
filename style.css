@@ -50,4 +50,40 @@ header{
   justify-content: space-evenly;
   height: 55px;
   align-items: center;
+ 
 }
+.container{
+  position: absolute;
+  width:100% ;
+  height: 550px;
+  overflow: hidden;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+.texto{
+  position: relative;
+  z-index: 2;
+  gap: 3rem;
+  margin-top:12rem;
+  margin-left:10rem;
+  width: 25rem;
+  flex-direction: column;
+  display: flex;
+  h1{
+    width: 3rem;
+    font-size: 45px;
+  }
+}
+ .bolsa-wallpaper{
+  position: absolute;
+  z-index: 0;
+  height: 100%;
+  width: 100%;
+  
+ }
+ button{
+  width:150px ;
+  height: 40px;
+  background-color: #19ac3e;
+  color: white;
+  border: 0;
+ }
