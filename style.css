@@ -53,14 +53,14 @@ header{
  
 }
 .container{
-  position: absolute;
+  position: relative;
   width:100% ;
   height: 550px;
   overflow: hidden;
   box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
 }
 .texto{
-  position: relative;
+  position: absolute;
   z-index: 2;
   gap: 3rem;
   margin-top:12rem;
@@ -86,4 +86,20 @@ header{
   background-color: #19ac3e;
   color: white;
   border: 0;
+ }
+ .primeira-fileira{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 30px;
+  gap: 35px;
+  img{
+    width: 100%;
+    height: 100%;
+  }
+ }
+
+ .bolsa{
+  width: 290px;
+  height: 270px;
  }
